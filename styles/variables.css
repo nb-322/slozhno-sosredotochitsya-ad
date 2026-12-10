@@ -2,3 +2,29 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  --bg-color: #fff2fb;
+  --text-color: #353430;
+  --title-color: #ffc2e6;
+  --title-shadow-color: #ff0070;
+  --accent-color: #ff8dcb;
+  --accent-text-color: #353430;
+  --decor-color: #353430;
+  --button-active-border: #353430;
+  --cover-image: url('../images/cover-image-light.png');
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #000028;
+    --text-color: #f1b2ce;
+    --title-color: #db00ff;
+    --title-shadow-color: #ff0070;
+    --accent-color: #ff0070;
+    --accent-text-color: #000028;
+    --decor-color: #ff0070;
+    --button-active-border: #ff0070;
+    --cover-image: url('../images/cover-image-dark.png');
+  }
+}
